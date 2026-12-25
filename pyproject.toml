@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamerhq-skill-translator"
+version = "0.1.0"
+description = "Portable GamerHQ Skill for one channel where everybody writes and reads in their own language"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{name = "GamerHQ"}]
+
+[project.entry-points."gamerhq.skills"]
+translator = "gamerhq_skill_translator:create_skill"
+
+[tool.setuptools]
+packages = ["gamerhq_skill_translator"]
+
+[tool.gamerhq]
+skill-id = "translator"
+runtime-api = "1"
+sdk = ">=0.3,<0.4"
+capabilities = [
+  "storage.skill",
+  "storage.atomic",
+  "scheduler.jobs",
+  "audit.write",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

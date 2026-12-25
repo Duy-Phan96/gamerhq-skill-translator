@@ -5,8 +5,8 @@ _Last updated: 2026-12-25_
 | Step | State |
 | --- | --- |
 | Translator service with quality test | Built and tested, not deployed |
-| Skill: rules, language settings, storage, word filter, administration | Next |
-| Bot integration: `/say`, **Translate**, **My Language**, channel | Planned, PR against `develop` in GamerHQ |
+| Skill: rules, language settings, storage, word filter, administration | Built and tested, not released |
+| Bot integration: `/say`, **Translate**, **My Language**, channel | Next, PR against `develop` in GamerHQ |
 | Test on Staging with two accounts | Planned |
 | Release for Production | Only after the owner's approval |
 

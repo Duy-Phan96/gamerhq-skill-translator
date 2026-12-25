@@ -1,0 +1,1 @@
+gamerhq-skill-sdk @ https://github.com/Duy-Phan96/GamerHQ/releases/download/skill-sdk-v0.3.3/gamerhq_skill_sdk-0.3.3-py3-none-any.whl --hash=sha256:5db5a43d6f54fd674e3b5230a1d3a05abd61feda59722188b92f559bd5238b57

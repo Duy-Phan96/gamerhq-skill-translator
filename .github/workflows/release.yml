@@ -1,0 +1,100 @@
+name: Release artifacts
+
+on:
+  push:
+    tags:
+      - "v*"
+  # Owner decision 2026-12-16: automation may publish a release from main.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify tag matches package version
+        shell: bash
+        run: |
+          expected="v$(python - <<'PY'
+          import tomllib
+          with open("pyproject.toml", "rb") as fh:
+              print(tomllib.load(fh)["project"]["version"])
+          PY
+          )"
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then
+            test "$GITHUB_REF_NAME" = "$expected"
+          else
+            test "$GITHUB_REF" = "refs/heads/main"
+          fi
+          echo "RELEASE_TAG=$expected" >> "$GITHUB_ENV"
+      - name: Install build tooling
+        run: python -m pip install --upgrade pip build
+      - name: Install immutable compatible GamerHQ Skill SDK
+        run: python -m pip install --require-hashes -r requirements-sdk.txt
+      - name: Build package
+        run: python -m build
+      - name: Install built wheel
+        run: python -m pip install dist/*.whl
+      - name: Dependency check
+        run: python -m pip check
+      - name: Verify installed entry point
+        run: |
+          python - <<'PY'
+          from importlib import metadata
+          eps = [ep for ep in metadata.entry_points(group="gamerhq.skills") if ep.name == "translator"]
+          assert len(eps) == 1, eps
+          skill = eps[0].load()()
+          assert skill.manifest.id == "translator"
+          import tomllib
+          with open("pyproject.toml", "rb") as fh:
+              expected_version = tomllib.load(fh)["project"]["version"]
+          assert skill.manifest.version == expected_version
+          assert skill.manifest.runtime_api_version == "1"
+          PY
+      - name: Create checksums
+        shell: bash
+        run: |
+          cd dist
+          sha256sum * > SHA256SUMS.txt
+      - name: Upload release artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: gamerhq-skill-translator-release
+          path: |
+            dist/*.whl
+            dist/*.tar.gz
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 90
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: gamerhq-skill-translator-release
+          path: dist
+      - name: Publish GitHub release with wheel and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="v$(python3 -c "import tomllib; print(tomllib.load(open('pyproject.toml','rb'))['project']['version'])")"
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then
+            test "$GITHUB_REF_NAME" = "$version"
+            target="--verify-tag"
+          else
+            target="--target $GITHUB_SHA"
+          fi
+          gh release view "$version" >/dev/null 2>&1 && { echo "Release $version already exists"; exit 1; }
+          gh release create "$version" $target --title "Translator $version" \
+            --notes "Reviewed Skill release. Checksums in SHA256SUMS.txt. Does not deploy GamerHQ." dist/*
