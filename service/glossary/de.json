@@ -1,0 +1,112 @@
+{
+ "keep": [
+  "lag",
+  "lags",
+  "raid",
+  "raids",
+  "boss",
+  "healer",
+  "tank",
+  "ranked"
+ ],
+ "before": {
+  "digga": "Alter",
+  "diggah": "Alter",
+  "digger": "Alter",
+  "bock auf": "Lust auf",
+  "bock": "Lust",
+  "nen": "einen",
+  "nem": "einem",
+  "nix": "nichts",
+  "laggt": "hat viel Lag",
+  "lagt": "hat viel Lag",
+  "krass": "unglaublich",
+  "zu schwer": "zu schwierig",
+  "one-shottet mich": "tötet mich mit einem Schlag",
+  "oneshottet mich": "tötet mich mit einem Schlag",
+  "one shottet mich": "tötet mich mit einem Schlag",
+  "in den voice": "in den Voice-Chat",
+  "in voice": "in den Voice-Chat",
+  "bis gleich": "bis später",
+  "zocken": "spielen",
+  "zockt": "spielt",
+  "zock": "spiele",
+  "mikro": "Mikrofon",
+  "mic": "Mikrofon",
+  "geil": "super",
+  "safe": "auf jeden Fall",
+  "kp": "keine Ahnung",
+  "kb": "keine Lust",
+  "vllt": "vielleicht",
+  "iwie": "irgendwie",
+  "mom": "Moment",
+  "suche noch": "Ich suche noch",
+  "hab": "habe",
+  "grad": "gerade",
+  "ka": "keine Ahnung",
+  "hdf": "halt den Mund",
+  "auf ne": "auf eine",
+  "ne runde": "eine Runde",
+  "ne gruppe": "eine Gruppe",
+  "krassen": "heftigen",
+  "mikro geht nicht": "Mikrofon funktioniert nicht",
+  "bock auf ne": "Lust auf eine"
+ },
+ "after": [
+  [
+   "raid",
+   "Razzia",
+   "Raid"
+  ],
+  [
+   "raid",
+   "Razzien",
+   "Raids"
+  ],
+  [
+   "raid",
+   "Überfall",
+   "Raid"
+  ],
+  [
+   "boss",
+   "\\bChef\\b",
+   "Boss"
+  ],
+  [
+   "ranked",
+   "Rangliste",
+   "Ranked"
+  ],
+  [
+   "tank",
+   "\\bPanzer\\b",
+   "Tank"
+  ],
+  [
+   "skin",
+   "\\b([Dd]ies|[Dd]ein|[Mm]ein)e Haut\\b",
+   "\\1en Skin"
+  ],
+  [
+   "skin",
+   "\\b[Dd]ie Haut\\b",
+   "den Skin"
+  ],
+  [
+   "skin",
+   "\\bHaut\\b",
+   "Skin"
+  ],
+  [
+   "dungeon",
+   "\\b(den|das) Verlies\\b",
+   "den Dungeon"
+  ],
+  [
+   "dungeon",
+   "\\bVerlies\\b",
+   "Dungeon"
+  ]
+ ]
+}

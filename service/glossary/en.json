@@ -1,0 +1,42 @@
+{
+ "keep": [
+  "lag"
+ ],
+ "before": {
+  "lfg": "looking for a group",
+  "lfm": "looking for more players",
+  "brb": "be right back",
+  "omw": "on my way",
+  "idk": "I don't know",
+  "ngl": "honestly",
+  "tbh": "to be honest",
+  "imo": "in my opinion",
+  "rn": "right now",
+  "ty": "thank you",
+  "thx": "thanks",
+  "np": "no problem",
+  "pls": "please",
+  "plz": "please",
+  "u": "you",
+  "wanna": "want to",
+  "gonna": "going to",
+  "gotta": "have to",
+  "anyone up for": "does anyone want to play",
+  "my mic is broken": "my microphone does not work",
+  "mic": "microphone",
+  "one-shots me": "kills me with one hit",
+  "one shots me": "kills me with one hit",
+  "lagging like crazy": "lagging a lot",
+  "is lagging": "has a lot of lag",
+  "join voice": "join the voice chat",
+  "join vc": "join the voice chat",
+  "vc": "voice chat",
+  "on sale": "at a discount",
+  "nerfed": "made weaker",
+  "buffed": "made stronger",
+  "noob": "beginner",
+  "is lagging like crazy": "has a lot of lag",
+  "worth it": "it is worth it",
+  "what time is the raid": "when does the raid start"
+ }
+}

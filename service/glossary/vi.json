@@ -1,0 +1,75 @@
+{
+ "keep": [
+  "lag",
+  "lags",
+  "raid",
+  "raids",
+  "boss",
+  "healer",
+  "tank",
+  "ranked"
+ ],
+ "before": {
+  "ko": "không",
+  "k": "không",
+  "hok": "không",
+  "hông": "không",
+  "dc": "được",
+  "đc": "được",
+  "ae ơi": "các bạn ơi",
+  "ae": "các bạn",
+  "anh em": "các bạn",
+  "mn": "mọi người",
+  "mik": "mình",
+  "mk": "mình",
+  "khó vãi": "quá khó",
+  "vãi": "quá",
+  "vl": "quá",
+  "vkl": "quá",
+  "lag quá": "bị lag nhiều quá",
+  "ntn": "như thế nào",
+  "bt": "biết",
+  "j": "gì",
+  "r": "rồi",
+  "trc": "trước",
+  "vs": "với",
+  "ng": "người",
+  "chỉ mình với": "hãy hướng dẫn mình",
+  "hack rồi": "đang gian lận",
+  "đang hack": "đang gian lận",
+  "vào voice chơi": "vào kênh thoại chơi",
+  "đang giảm giá, mua không": "đang được giảm giá, bạn có muốn mua không",
+  "vào game đi": "vào chơi game đi",
+  "mới chơi game này": "vừa bắt đầu chơi game này",
+  "tối nay có ai chơi": "tối nay có ai muốn chơi",
+  "mạng nhà mình": "internet của mình",
+  "người mới có chơi chung được không": "người mới có thể chơi cùng các bạn không"
+ },
+ "after": [
+  [
+   "boss",
+   "Ông chủ",
+   "Boss"
+  ],
+  [
+   "boss",
+   "ông chủ|tên trùm",
+   "boss"
+  ],
+  [
+   "raid",
+   "(cuộc )?đột kích",
+   "raid"
+  ],
+  [
+   "tank",
+   "(chiếc )?xe tăng",
+   "tank"
+  ],
+  [
+   "skin",
+   "làn da|\\bda\\b",
+   "skin"
+  ]
+ ]
+}

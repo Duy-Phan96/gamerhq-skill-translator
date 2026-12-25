@@ -1,0 +1,56 @@
+{
+ "keep": [
+  "lag",
+  "lags",
+  "raid",
+  "raids",
+  "boss",
+  "healer",
+  "tank",
+  "ranked"
+ ],
+ "before": {
+  "micro": "micrófono",
+  "no me funciona el micro": "mi micrófono no funciona",
+  "q": "que",
+  "xq": "porque",
+  "pq": "porque",
+  "tmb": "también",
+  "tb": "también",
+  "bn": "bien",
+  "finde": "fin de semana",
+  "va con mucho lag": "tiene mucho lag",
+  "al voz": "al chat de voz",
+  "te metes al voz": "entras al chat de voz",
+  "lleva hacks": "está haciendo trampas",
+  "buena partida": "buen juego",
+  "más rota": "más poderosa",
+  "está rota": "es demasiado poderosa",
+  "se apunta a unas partidas": "quiere jugar unas partidas",
+  "tío": "amigo",
+  "ese tío": "ese tipo",
+  "mola": "es genial",
+  "wey": "amigo",
+  "cascos": "auriculares",
+  "curro": "trabajo",
+  "madre mía": "increíble",
+  "se me ha caído internet": "se me ha cortado internet"
+ },
+ "after": [
+  [
+   "raid",
+   "\\bredada\\b",
+   "raid"
+  ],
+  [
+   "skin",
+   "\\bpiel\\b",
+   "skin"
+  ],
+  [
+   "voice chat",
+   "charla de voz",
+   "chat de voz"
+  ]
+ ]
+}

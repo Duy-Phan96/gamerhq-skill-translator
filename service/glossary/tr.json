@@ -1,0 +1,53 @@
+{
+ "keep": [
+  "lag",
+  "lags",
+  "raid",
+  "raids",
+  "boss",
+  "healer",
+  "tank",
+  "ranked"
+ ],
+ "before": {
+  "kanka": "arkadaşım",
+  "knk": "arkadaşım",
+  "aga": "arkadaşım",
+  "nbr": "ne haber",
+  "naber": "ne haber",
+  "slm": "selam",
+  "tmm": "tamam",
+  "bi": "bir",
+  "mrb": "merhaba",
+  "tşk": "teşekkürler",
+  "saol": "teşekkürler",
+  "sunucu": "server",
+  "sese gelsene": "sesli sohbete gelsene",
+  "sese gel": "sesli sohbete gel",
+  "indirimden aldım": "indirimde satın aldım",
+  "sese gelin": "sesli sohbete gelin",
+  "yok artık": "inanılmaz"
+ },
+ "after": [
+  [
+   "boss",
+   "\\b[Pp]atron\\b",
+   "boss"
+  ],
+  [
+   "skin",
+   "\\bcildin\\b",
+   "skinin"
+  ],
+  [
+   "skin",
+   "\\bcildi\\b",
+   "skini"
+  ],
+  [
+   "skin",
+   "\\bcilt\\b",
+   "skin"
+  ]
+ ]
+}

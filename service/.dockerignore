@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!THIRD_PARTY.md
+!models.lock.json
+!requirements*.lock
+!glossary
+!tools/fetch_models.py
+!translator/*.py

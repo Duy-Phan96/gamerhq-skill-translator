@@ -1,0 +1,75 @@
+{
+ "keep": [
+  "lag",
+  "lags",
+  "raid",
+  "raids",
+  "boss",
+  "healer",
+  "tank"
+ ],
+ "before": {
+  "mdr": "haha",
+  "ptdr": "haha",
+  "jsuis": "je suis",
+  "chuis": "je suis",
+  "j'suis": "je suis",
+  "jpp": "je n'en peux plus",
+  "tkt": "ne t'inquiète pas",
+  "stp": "s'il te plaît",
+  "svp": "s'il vous plaît",
+  "slt": "salut",
+  "pk": "pourquoi",
+  "pq": "pourquoi",
+  "qqn": "quelqu'un",
+  "dsl": "désolé",
+  "c": "c'est",
+  "lag de ouf": "a énormément de lag",
+  "de ouf": "incroyable",
+  "des rankeds": "des parties classées",
+  "ranked": "partie classée",
+  "marche pas": "ne marche pas",
+  "il me one-shot": "il me tue en un coup",
+  "me one-shot": "me tue en un coup",
+  "il cheat ce mec": "ce mec triche",
+  "cheat": "triche",
+  "en vocal": "dans le chat vocal",
+  "belle partie": "belle victoire",
+  "j'arrive": "je serai là",
+  "j’arrive": "je serai là",
+  "meuf": "fille",
+  "relou": "ennuyeux",
+  "quel casque": "quel casque audio",
+  "taf": "travail",
+  "même si je débute": "même si je suis débutant",
+  "t'as déjà": "as-tu déjà",
+  "t’as déjà": "as-tu déjà"
+ },
+ "after": [
+  [
+   "boss",
+   "\\bpatron\\b",
+   "boss"
+  ],
+  [
+   "tank",
+   "\\bchars?\\b",
+   "tank"
+  ],
+  [
+   "skin",
+   "\\bcette peau\\b",
+   "ce skin"
+  ],
+  [
+   "skin",
+   "\\bla peau\\b",
+   "le skin"
+  ],
+  [
+   "skin",
+   "\\bpeau\\b",
+   "skin"
+  ]
+ ]
+}
