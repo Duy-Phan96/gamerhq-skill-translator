@@ -6,8 +6,8 @@ _Last updated: 2026-12-25_
 | --- | --- |
 | Translator service with quality test | Built and tested, not deployed |
 | Skill: rules, language settings, storage, word filter, administration | Built and tested, not released |
-| Bot integration: `/say`, **Translate**, **My Language**, channel | Next, PR against `develop` in GamerHQ |
-| Test on Staging with two accounts | Planned |
+| Bot integration: `/say`, **Translate**, **My Language**, channel | [PR 886](https://github.com/Duy-Phan96/GamerHQ/pull/886) against `develop`, in review |
+| Test on Staging with two accounts | [Script](docs/STAGING.md) ready, waits for the bot integration and the owner |
 | Release for Production | Only after the owner's approval |
 
 ## Later

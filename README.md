@@ -13,7 +13,7 @@ without an outside translation service.
 | --- | --- | --- |
 | Translator service | [`service/`](service) | Built and tested, not deployed |
 | Skill (rules, language settings, storage, filter) | [`gamerhq_skill_translator/`](gamerhq_skill_translator) | Built and tested, not released |
-| Command, buttons and channel | [GamerHQ](https://github.com/Duy-Phan96/GamerHQ), own PR against `develop` | Next |
+| Command, buttons and channel | [GamerHQ](https://github.com/Duy-Phan96/GamerHQ), [PR 886](https://github.com/Duy-Phan96/GamerHQ/pull/886) against `develop` | In review |
 
 See [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md).
 
@@ -72,6 +72,7 @@ An own container with Mozilla's Firefox translation models and the Bergamot engi
 | Image | about 2.7 GB, all models included and checked with SHA-256 |
 | Texts | never stored and never logged |
 
+- [Staging: install, start, stop, remove](docs/STAGING.md)
 - [API](docs/SERVICE_API.md)
 - [Quality test and glossary](docs/QUALITY.md)
 - [Licenses of engine and models](service/THIRD_PARTY.md)
