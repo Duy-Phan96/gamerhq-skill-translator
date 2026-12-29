@@ -1,14 +1,14 @@
 # Roadmap
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-29_
 
 | Step | State |
 | --- | --- |
-| Translator service with quality test | Built and tested, not deployed |
-| Skill: rules, language settings, storage, word filter, administration | Built and tested, not released |
-| Bot integration: `/say`, **Translate**, **My Language**, channel | [PR 886](https://github.com/Duy-Phan96/GamerHQ/pull/886) against `develop`, in review |
-| Test on Staging with two accounts | [Script](docs/STAGING.md) ready, waits for the bot integration and the owner |
-| Release for Production | Only after the owner's approval |
+| Translator service with quality test | Built, runs on Staging |
+| Skill: rules, language settings, storage, word filter, administration | 0.1.0 |
+| Bot integration: `/say`, **Translate**, **My Language**, channel | Merged, part of GamerHQ since RC72, off by default |
+| Test on Staging | Passed 2026-12-28. Not tested by hand: a second member account, moderators deleting messages of others |
+| Release for Production | In preparation (owner 2026-12-29). Going live needs the owner's separate approval |
 
 ## Later
 
